@@ -1,6 +1,6 @@
 # University Course & Student Portal Manager
 
-A beginner Python project to practice Lecture 4 - Dictionaries & Sets, from Shradha Khapra's Python Course.
+A beginner Python project to practice Dictionaries & Sets.
 
 ## What I Practiced
 - Sets: .add(), .union(), .intersection()
@@ -15,7 +15,4 @@ A beginner Python project to practice Lecture 4 - Dictionaries & Sets, from Shra
 3. Calculates average marks and assigns Merit Scholarship or Standard Enrollment
 
 ## Language
-Python (No loops, No functions - Lecture 1 to 4 only)
-
-## Author
-Pre-Medical student learning BS Software Engineering | Air University Islamabad (Spring 2027)
+Python (Dictionaries & Sets)
